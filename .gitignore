@@ -1,4 +1,4 @@
-# Dependencias e build
+# Dependências e build
 node_modules/
 dist/
 *.tsbuildinfo
@@ -13,7 +13,7 @@ reports/
 .env.*
 !.env.example
 
-# Sistema Operacional e editores
+# Sistema operacional e editores
 .DS_Store
 Thumbs.db
 .idea/
