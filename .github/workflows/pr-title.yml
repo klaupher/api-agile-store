@@ -1,0 +1,33 @@
+name: PR
+
+on:
+  pull_request:
+    types: [opened, edited, reopened, synchronize]
+
+permissions:
+  pull-requests: read
+
+jobs:
+  pr-title:
+    name: PR Title Check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: amannn/action-semantic-pull-request@v6
+        env: 
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          types: |
+            feat
+            fix
+            refactor
+            test
+            docs
+            build
+            ci
+            chore
+            perf
+          requireScope: true
+          subjectPattern: ^[a-z].[^.]$
+          subjectPatternError: |
+           "O assunto "{subject}" não segue o padrão de formatação. O assunto deve começar com letra minúscula e não deve terminar com ponto final."
+           
