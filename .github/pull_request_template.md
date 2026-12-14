@@ -1,10 +1,13 @@
 ## What
-<!--  O que esse PR entrega? Qual aula/etepa do curso -->
+
+<!-- O que este PR entrega? Qual aula/etapa do curso? -->
 
 ## Why
-<!-- Por  que a mudança é necessária? -->
 
-# Checklist
--[] Tests written bfore the implementation (TDD), when applicable
--[] 'npm run lint' and 'npm run test' pass locally
--[] PR title follow Conventional Commits (e.g `feat(orders): add order aggregate`) 
+<!-- Por que a mudança é necessária? -->
+
+## Checklist
+
+- [ ] Tests written before the implementation (TDD), when applicable
+- [ ] `npm run lint` and `npm test` pass locally
+- [ ] PR title follows Conventional Commits (e.g. `feat(orders): add order aggregate`)
