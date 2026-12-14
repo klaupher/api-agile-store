@@ -1,8 +1,8 @@
 import {
   FastifyAdapter,
-  type NestFastifyApplication
+  type NestFastifyApplication,
 } from '@nestjs/platform-fastify';
-import { Test, TestingModule } from '@nestjs/testing';
+import { Test, type TestingModule } from '@nestjs/testing';
 import { AppModule } from './../src/app.module.js';
 
 describe('GET /health (e2e)', () => {
@@ -14,7 +14,7 @@ describe('GET /health (e2e)', () => {
     }).compile();
 
     app = moduleRef.createNestApplication<NestFastifyApplication>(
-      new FastifyAdapter
+      new FastifyAdapter(),
     );
     await app.init();
     await app.getHttpAdapter().getInstance().ready();
@@ -29,5 +29,4 @@ describe('GET /health (e2e)', () => {
     expect(response.statusCode).toBe(200);
     expect(response.json()).toMatchObject({ status: 'ok' });
   });
-
 });

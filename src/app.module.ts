@@ -4,4 +4,4 @@ import { HealthModule } from './health/health.module.js';
 @Module({
   imports: [HealthModule],
 })
-export class AppModule { }
+export class AppModule {}
