@@ -13,9 +13,9 @@ export default defineConfig({
         'src/**/__tests__/**',
         'src/**/*.spec.ts',
         'src/**/*.module.ts',
-        'src/main.ts'
+        'src/main.ts',
       ],
       reporter: ['text', 'html', 'lcov'],
-    }
+    },
   },
 });
