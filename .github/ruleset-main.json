@@ -27,7 +27,7 @@
           { "context": "Lint" },
           { "context": "Tests" },
           { "context": "Build" },
-          { "context": "Conventional PR title" }
+          { "context": "PR Title Check" }
         ]
       }
     }
