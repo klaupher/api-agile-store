@@ -1,6 +1,5 @@
 import { Controller, Get } from '@nestjs/common';
 
-
 export type HealthStatus = {
   status: 'ok';
   uptimeInSecounds: number;
@@ -12,7 +11,7 @@ export class HealthController {
   check(): HealthStatus {
     return {
       status: 'ok',
-      uptimeInSecounds: Math.floor(process.uptime())
+      uptimeInSecounds: Math.floor(process.uptime()),
     };
   }
 }
