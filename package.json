@@ -43,7 +43,7 @@
     "@vitest/coverage-v8": "^5.1.2",
     "dependency-cruiser": "^18.9.1",
     "oxlint": "^1.58.0",
-    "oxlint-tsgolint": "^7.0.2001",
+    "oxlint-tsgolint": "^7.1.2000",
     "prettier": "^3.4.2",
     "source-map-support": "^0.5.21",
     "typescript": "^6.0.2",
